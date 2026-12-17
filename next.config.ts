@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
 		return [
 			{
 				source: "/webinar",
-				destination: "https://magenta-triangle-863913.framer.app/",
+				destination: "https://magnushathaway.exlyapp.com/a9896868-303c-4719-8c81-e653884bc90f",
 			},
 		];
 	},
