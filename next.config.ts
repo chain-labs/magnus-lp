@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
 	    {
 	      source: "/_next/static/:path*",
 	      destination:
-	        "https://magnushathaway.exlyapp.com/_next/static/:path*",
+	        "https://india-megatrends.emergent.host/_next/static/:path*",
 	    },
 	  ];
 	},
