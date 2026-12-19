@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
 	    {
 	      source: "/webinar",
 	      destination:
-	        "https://magnushathaway.exlyapp.com/a9896868-303c-4719-8c81-e653884bc90f",
+	        "https://india-megatrends.emergent.host",
 	    },
 	    {
 	      source: "/_next/static/:path*",
